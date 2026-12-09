@@ -8,12 +8,12 @@ KeyShot Product Renderer — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [juvdazwixqa.nexustool.fun](https://juvdazwixqa.nexustool.fun/)
-- **Full URL:** `https://juvdazwixqa.nexustool.fun/`
+- **Release page:** [juvdazwixqa.moltora.com](https://juvdazwixqa.moltora.com/)
+- **Full URL:** `https://juvdazwixqa.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **juvdazwixqa.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **juvdazwixqa.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ KeyShot Product Renderer — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **juvdazwixqa.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **juvdazwixqa.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
